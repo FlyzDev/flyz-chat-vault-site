@@ -1,0 +1,60 @@
+# Flyz Chat Vault — Privacy Policy
+
+**Effective date: November 23, 2026**
+
+Flyz Chat Vault is a browser extension that lets you save, search, and export copies of conversations from supported ChatGPT and Claude web pages. The product's sole purpose is to create and manage a **user-controlled, local conversation archive**.
+
+## What information is accessed
+
+Only after you affirmatively acknowledge the in-extension disclosure and click **Save this conversation**, the extension may read the open conversation's messages, title, message roles, timestamps, accessible images, relevant tool-call/result information, and limited API event-count metadata. If you choose to import a JSON or ZIP file, the file is read locally. The extension may also record source URLs or source conversation identifiers in its local archive for reference.
+
+The extension **does not run an automatic background collector** or watch your browsing history. It uses temporary `activeTab` access only for the tab on which you initiate a capture.
+
+## Where information is processed and stored
+
+Captured conversations and imported files are stored in your **browser profile's local IndexedDB**. Flyz Chat Vault does not operate an analytics endpoint, remote backup service, account server, or advertisement tracker and **does not send your chats, attachments, or passwords to Flyz-controlled servers**.
+
+During user-initiated capture, the extension may make **read-only HTTPS requests to the first-party ChatGPT or Claude service origin** using the session that is already signed in in that tab. These requests are handled by the respective service provider, under its own terms and privacy policy. Requests are not forwarded to Flyz.
+
+## Permissions and purpose
+
+- **activeTab:** temporary access to the currently active supported conversation tab, after your action.
+- **scripting:** read a supported page's conversation content through a user-initiated script.
+- **unlimitedStorage:** support user-selected large local message/media archives; browser and disk limits still apply.
+- **sidePanel:** enable a local archive reader in Chrome's side-panel interface.
+
+There are **no permanent host permissions**, advertising trackers, remote configuration scripts, or background content scripts.
+
+## Encryption and exports
+
+Local at-rest encryption is **optional and off by default**. If enabled, the extension encrypts conversation bodies, historical snapshots, and stored image payloads with AES-256-GCM; a separate derived HMAC key protects identifiers of shared encrypted media. The password and derived keys are not persistently saved by the extension. A separate password-protected `.fvault` full-backup export is available.
+
+Ordinary exports such as JSON, ZIP, Markdown, TXT, DOCX or printed PDF **may be unencrypted**, even when the local vault is encrypted. Files you download are outside the extension's control. Older deleted plaintext storage blocks, historical browser backups, screenshots and memory while unlocked are **not securely erased** by enabling encryption. If your password is lost, there is no recovery service.
+
+## Retention, deletion, and user choices
+
+You choose what to capture and may delete individual conversations and their associated historical versions from the archive UI, or remove the extension and its browser-local data. Local data is retained until removed by you, browser data clearing, or profile deletion. Deleting data in the application does not guarantee forensic erasure of previously freed SSD blocks or OS backups. Exported files must be deleted separately.
+
+The extension does **not sell** personal data and does not use conversations for targeted ads, profiling, model training, or unrelated purposes. No information is sold to advertisers.
+
+## Completeness limitations
+
+Source interfaces and undocumented session endpoints can change. Some messages, alternative edit branches, tool outputs and image files may be unavailable, particularly in partial DOM captures. SHA-256 checks on a backup establish local content integrity but **cannot verify that a third-party provider's complete server-side history was captured**.
+
+This extension is independent and is not affiliated with or endorsed by OpenAI, Anthropic, ChatGPT or Claude.
+
+## Policy changes and contact
+
+Material changes in data handling will be prominently disclosed to users before further collection. You can report privacy or support issues through [Flyz Chat Vault support](https://github.com/FlyzDev/flyz-chat-vault-site/issues). For security issues, avoid posting private conversation text, API tokens, screenshots of sensitive content or encrypted backup passwords to public issues.
+
+## Chrome Web Store Limited Use
+
+Information accessed through browser extension APIs is used only to provide the user-requested local conversation archive features described here. Use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.
+
+---
+
+# Gizlilik politikası (Türkçe özet)
+
+Flyz Chat Vault yalnızca kullanıcı açıkça izin verip **konuşmayı kaydet** düğmesine bastığında desteklenen ChatGPT/Claude sayfasındaki okunabilir konuşma içeriğini ve erişilebilir görselleri okur. İçerik tarayıcının yerel IndexedDB deposunda tutulur; Flyz'e ait sunuculara gönderilmez. Hizmet sağlayıcıların kendi sunucularına, mevcut oturum aracılığıyla okuma istekleri yapılabilir.
+
+Cihazdaki şifreleme isteğe bağlıdır ve varsayılan olarak kapalıdır. Şifresiz ZIP/JSON/PDF dışa aktarımları hassas veri içerebilir. Kayıtlar kullanıcı tarafından silinebilir; SSD'nin daha önce boşaltılmış bloklarının güvenli silindiği garanti edilmez. Kaynak sohbetlerin eksiksiz yakalandığı garanti edilmez. Veriler reklam, üçüncü taraf satış veya model eğitimi için kullanılmaz. İlgili ayrıntılar yukarıdaki İngilizce politikada yer alır.
