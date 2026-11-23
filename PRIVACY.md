@@ -2,7 +2,7 @@
 
 **Effective date: November 23, 2026**
 
-Flyz Chat Vault is a browser extension that lets you save, search, and export copies of conversations from supported ChatGPT and Claude web pages. The product's sole purpose is to create and manage a **user-controlled, local conversation archive**.
+Flyz Chat Vault is a browser extension that lets you save, search, and export copies of conversations from supported ChatGPT, Claude and Gemini web pages. The product's sole purpose is to create and manage a **user-controlled, local conversation archive**.
 
 ## What information is accessed
 
@@ -14,7 +14,7 @@ The extension **does not run an automatic background collector** or watch your b
 
 Captured conversations and imported files are stored in your **browser profile's local IndexedDB**. Flyz Chat Vault does not operate an analytics endpoint, remote backup service, account server, or advertisement tracker and **does not send your chats, attachments, or passwords to Flyz-controlled servers**.
 
-During user-initiated capture, the extension may make **read-only HTTPS requests to the first-party ChatGPT or Claude service origin** using the session that is already signed in in that tab. These requests are handled by the respective service provider, under its own terms and privacy policy. Requests are not forwarded to Flyz.
+During user-initiated capture, the extension may make **read-only HTTPS requests to the first-party ChatGPT, Claude or Gemini service origin** using the session that is already signed in in that tab. These requests are handled by the respective service provider, under its own terms and privacy policy. Requests are not forwarded to Flyz.
 
 ## Permissions and purpose
 
@@ -41,7 +41,7 @@ The extension does **not sell** personal data and does not use conversations for
 
 Source interfaces and undocumented session endpoints can change. Some messages, alternative edit branches, tool outputs and image files may be unavailable, particularly in partial DOM captures. SHA-256 checks on a backup establish local content integrity but **cannot verify that a third-party provider's complete server-side history was captured**.
 
-This extension is independent and is not affiliated with or endorsed by OpenAI, Anthropic, ChatGPT or Claude.
+This extension is independent and is not affiliated with or endorsed by OpenAI, Anthropic, ChatGPT, Claude or Gemini.
 
 ## Policy changes and contact
 
@@ -55,6 +55,10 @@ Information accessed through browser extension APIs is used only to provide the 
 
 # Gizlilik politikası (Türkçe özet)
 
-Flyz Chat Vault yalnızca kullanıcı açıkça izin verip **konuşmayı kaydet** düğmesine bastığında desteklenen ChatGPT/Claude sayfasındaki okunabilir konuşma içeriğini ve erişilebilir görselleri okur. İçerik tarayıcının yerel IndexedDB deposunda tutulur; Flyz'e ait sunuculara gönderilmez. Hizmet sağlayıcıların kendi sunucularına, mevcut oturum aracılığıyla okuma istekleri yapılabilir.
+Flyz Chat Vault yalnızca kullanıcı açıkça izin verip **konuşmayı kaydet** düğmesine bastığında desteklenen ChatGPT/Claude/Gemini sayfasındaki okunabilir konuşma içeriğini ve erişilebilir görselleri okur. İçerik tarayıcının yerel IndexedDB deposunda tutulur; Flyz'e ait sunuculara gönderilmez. Hizmet sağlayıcıların kendi sunucularına, mevcut oturum aracılığıyla okuma istekleri yapılabilir.
 
 Cihazdaki şifreleme isteğe bağlıdır ve varsayılan olarak kapalıdır. Şifresiz ZIP/JSON/PDF dışa aktarımları hassas veri içerebilir. Kayıtlar kullanıcı tarafından silinebilir; SSD'nin daha önce boşaltılmış bloklarının güvenli silindiği garanti edilmez. Kaynak sohbetlerin eksiksiz yakalandığı garanti edilmez. Veriler reklam, üçüncü taraf satış veya model eğitimi için kullanılmaz. İlgili ayrıntılar yukarıdaki İngilizce politikada yer alır.
+
+## Gemini-specific limitations
+
+Gemini web support is experimental and **partial DOM capture only**: only messages actually loaded and visible to the user's signed-in conversation page can be collected. It cannot prove complete server-side history. The extension does not read unrelated Google account data or automatically monitor sessions. User confirmation is required. Some same-origin media loading may use the signed-in page; nothing is transmitted to a Flyz-operated service.

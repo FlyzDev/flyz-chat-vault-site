@@ -8,7 +8,7 @@ This public repository contains **only** privacy, usage and support information 
 
 ## What it does
 
-Flyz Chat Vault lets you manually capture supported ChatGPT and Claude conversations into your browser's own storage, search the saved records, and download archives. It does not automatically copy browsing sessions or upload conversations to a Flyz-operated server. At-rest encryption is optional.
+Flyz Chat Vault lets you manually capture supported ChatGPT, Claude and Gemini conversations into your browser's own storage, search the saved records, and download archives. It does not automatically copy browsing sessions or upload conversations to a Flyz-operated server. At-rest encryption is optional.
 
 ## Support checklist
 
