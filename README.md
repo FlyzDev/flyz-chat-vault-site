@@ -19,3 +19,7 @@ For incomplete captures, check the archive integrity warning and compare the fir
 ## Disclaimer
 
 This extension is an independent utility, not an official OpenAI/Anthropic product. Its ability to read an existing signed-in session does not imply the provider guarantees complete export or continued availability of undocumented APIs.
+
+## Documentation index
+
+A concise [machine-readable documentation index](llms.txt) links to the actual features, usage and limitations of this project.
